@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/saboooor/PylonSlimefunPack/compare/v1.2.0...v1.3.0) (2026-12-31)
+
+
+### Features
+
+* Update PylonPack to latest ([61c9c45](https://github.com/saboooor/PylonSlimefunPack/commit/61c9c45526073cc213742ec8dab0164be3011605))
+
 ## [1.2.0](https://github.com/saboooor/PylonSlimefunPack/compare/v1.1.1...v1.2.0) (2026-06-05)
 
 
